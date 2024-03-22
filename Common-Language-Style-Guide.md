@@ -5,7 +5,7 @@ The following terms describe different forms of capitalization
 - snake_case
 - kebab-case
 
-If an identifier contains more than one word, do not use underscores ( _ ) or hyphens ( - ), except when the identifier is using UPPER_CASE.
+If an identifier contains more than one word, do not use underscores ( _ ) or hyphens ( - ), except when the identifier is using UPPER_CASE or snake_case.
 
 | Identifier          | Casing      |
 | -----------         | ----------- |
