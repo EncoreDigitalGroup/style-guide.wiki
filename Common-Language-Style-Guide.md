@@ -1,5 +1,3 @@
-# Common Definitions Across Languages
-
 The following terms describe different forms of capitalization
 - StudlyCase
 - camelCase
