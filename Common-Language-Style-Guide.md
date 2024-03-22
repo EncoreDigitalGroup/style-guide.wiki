@@ -20,4 +20,4 @@ If an identifier contains more than one word, do not use underscores ( _ ) or hy
 | Function Name       | snake_case  |
 | Function Parameters | camelCase   |
 
-If you encounter a scenario not covered here, please refer to the language-specific style guide. Please submit a PR with your proposed solution if the scenario is still not covered.
+If you encounter a scenario not covered here, please refer to the language-specific style guide. Please submit an issue detailing your proposed solution if the scenario is still not covered.
